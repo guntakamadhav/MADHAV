@@ -1,0 +1,4 @@
+S001,John Matthew,A1,90,Excellent student with strong performance
+S002,Sarah Louise,B2,85,Shows good consistency
+S003,Mark Anthony,C1,70,Average but improving
+24110011532,mad,t,9,0
